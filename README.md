@@ -20,3 +20,7 @@ My current focus is the gap between impressive agent demos and agent systems tha
 ## What I Am Looking For
 
 I am interested in practical collaborations around production agent memory, trace design, runtime evidence, and governance primitives for autonomous or semi-autonomous AI systems.
+
+---
+
+Author: Norika Oda (織田紀香) · https://norika.tw
